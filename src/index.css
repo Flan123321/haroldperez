@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-barber-dark: #101010;
+  --color-barber-gold: #C9A961;
+  --color-barber-copper: #B87333;
+  --color-barber-gray: #1a1a1a;
+  --color-barber-light-gray: #2a2a2a;
+
+  --font-family-montserrat: 'Montserrat', sans-serif;
+  --font-family-inter: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-barber-dark);
+    color: white;
+    font-family: var(--font-family-inter);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-family-montserrat);
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    background: linear-gradient(to right, var(--color-barber-gold), var(--color-barber-copper));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glass-effect {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
